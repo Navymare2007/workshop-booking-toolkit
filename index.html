@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Book hands-on creative workshops with Field Notes Studio.">
+  <title>Field Notes Studio — Workshop bookings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#workshops">Skip to workshops</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Field Notes Studio home">
+        <span class="brand-mark" aria-hidden="true">FN</span>
+        <span>Field Notes<br><em>Studio</em></span>
+      </a>
+      <div class="nav-links">
+        <a href="#workshops">Workshops</a>
+        <a href="#about">Our approach</a>
+        <a class="nav-cta" href="#booking">Your booking <span id="nav-count">0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Learn by making · Spring 2025</p>
+        <h1 id="hero-title">Make room for<br><span>good ideas.</span></h1>
+        <p class="hero-intro">Small-group workshops for curious people. Come with an open mind, leave with something you made yourself.</p>
+        <a class="button button-dark" href="#workshops">Explore workshops <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="art-card art-card-one">CREATE<br><span>WITH INTENT</span></div>
+        <div class="art-card art-card-two">✳</div><div class="art-caption">Tools down.<br>Curiosity up.</div>
+      </div>
+    </section>
+
+    <section class="workshop-section shell" id="workshops" aria-labelledby="workshop-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / Choose your session</p><h2 id="workshop-title">Find your next<br><em>favourite thing.</em></h2></div>
+        <p class="section-note">Six thoughtful sessions, led by makers who love sharing what they know.</p>
+      </div>
+      <div class="toolbar" role="search">
+        <label class="search-wrap"><span class="visually-hidden">Search workshops</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search by name or skill…" autocomplete="off"></label>
+        <div class="filters" aria-label="Filter workshops by category">
+          <button class="filter active" type="button" data-filter="All">All</button>
+          <button class="filter" type="button" data-filter="Hands-on">Hands-on</button>
+          <button class="filter" type="button" data-filter="Mindful">Mindful</button>
+          <button class="filter" type="button" data-filter="Food & drink">Food & drink</button>
+        </div>
+      </div>
+      <div class="workshop-grid" id="workshop-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No workshops match that search. Try another word or clear the filter.</p>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="shell about-grid"><div><p class="eyebrow">02 / Why Field Notes</p><h2 id="about-title">A little less<br><em>screen time.</em></h2></div><div class="about-copy"><p>We believe the best learning happens with your hands busy and your phone out of reach. Our workshops are intentionally small, welcoming spaces for trying something new.</p><div class="stat-row"><div><strong>6–12</strong><span>people per session</span></div><div><strong>100%</strong><span>good energy guaranteed</span></div></div></div></div>
+    </section>
+
+    <section class="booking-section shell" id="booking" aria-labelledby="booking-title">
+      <div class="booking-header"><div><p class="eyebrow">03 / Make it official</p><h2 id="booking-title">Your booking.</h2></div><p id="booking-status" class="booking-status">Choose a workshop to get started.</p></div>
+      <div class="booking-layout">
+        <div class="booking-form-wrap">
+          <form id="booking-form" novalidate>
+            <fieldset><legend>Your details</legend><div class="form-grid">
+              <div class="field"><label for="name">Full name <span aria-hidden="true">*</span></label><input id="name" name="name" type="text" autocomplete="name" required><small class="error" id="name-error"></small></div>
+              <div class="field"><label for="email">Email address <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required><small class="error" id="email-error"></small></div>
+            </div></fieldset>
+            <fieldset><legend>Pick a workshop</legend><div class="field"><label for="workshop-select">Workshop <span aria-hidden="true">*</span></label><select id="workshop-select" name="workshop" required><option value="">Select a workshop…</option></select><small class="error" id="workshop-error"></small></div><div class="quantity-row"><div><label for="quantity">Number of seats</label><p class="field-hint">Bring a friend, or keep it all to yourself.</p></div><div class="stepper"><button type="button" id="decrease" aria-label="Decrease seats">−</button><output id="quantity-output" for="quantity">1</output><button type="button" id="increase" aria-label="Increase seats">+</button><input id="quantity" name="quantity" type="number" value="1" min="1" max="1" hidden></div></div><small class="error" id="quantity-error"></small></fieldset>
+            <label class="consent"><input type="checkbox" id="consent" required><span>I agree to receive booking confirmation and practical workshop details.</span></label><small class="error" id="consent-error"></small>
+            <button class="button button-dark submit-button" type="submit">Reserve my seats <span aria-hidden="true">↗</span></button><p class="form-footnote">No payment today. We’ll confirm your place by email.</p>
+          </form>
+        </div>
+        <aside class="booking-summary" aria-label="Booking summary"><p class="summary-label">Summary</p><div class="summary-empty" id="summary-empty">Your selected workshop<br>will appear here.</div><div id="summary-content" hidden><div class="summary-color" id="summary-color"></div><h3 id="summary-name"></h3><p id="summary-meta"></p><div class="summary-line"><span>Seats</span><strong id="summary-seats">1</strong></div><div class="summary-line total"><span>Total</span><strong id="summary-total">£0</strong></div></div><p class="summary-note">All materials are included in your booking.</p></aside>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell"><span>© 2025 Field Notes Studio</span><span>Made for making things.</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
