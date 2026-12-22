@@ -2,7 +2,7 @@
 
 ## Slide 1 — Title
 
-CS181L P1 Campus Workshop Booking Toolkit. Team: Faizan Naveed 2630050, Taha Bin Qaiser 2630090, Muhammad Haroon 2630070.
+CS181L P1 Campus Workshop Booking Toolkit. Team: Faizan Naveed 2630050, Muhammad Haroon 2630070, M. Bilawal 2630056.
 
 ## Slide 2 — Problem and solution
 
@@ -16,7 +16,7 @@ Six workshops W1–W6. Total booked value: PKR27,450. Mean fee: PKR608.33. Total
 
 Prepared the exact source dataset, formula-based workbook analysis, and Access table/query design. Demonstration: show Available and BookedValue formulas and the summary values.
 
-## Slide 5 — Taha’s contribution
+## Slide 5 — Bilawal’s contribution
 
 Built the page structure, responsive styling, Bootstrap layout, accessible labels, table, filters, and responsive navigation. Demonstration: use search/category filters and show the sold-out W2 state.
 
