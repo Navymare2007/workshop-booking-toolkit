@@ -11,7 +11,7 @@ The approved team roster is recorded below. This trace is a bounded disclosure o
 | Team member | Role in this project | Name/status |
 | --- | --- | --- |
 | Faizan Naveed — 2630050 | Data preparation and Access workflow | Recorded |
-| Taha Bin Qaiser — 2630090 | Analysis, report, and presentation traceability | Recorded |
+| M. Bilawal — 2630056 | Analysis, report, and presentation traceability | Recorded |
 | Muhammad Haroon — 2630070 | Testing, research verification, and final review | Recorded |
 
 ## Prompt register
