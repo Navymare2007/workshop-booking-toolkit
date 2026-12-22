@@ -1,60 +1,29 @@
-/* Save each SELECT as a separate Access query using the name in the comment. */
+/* Save each SELECT as a separate Access query using the indicated name. */
 
-/* qryDataQuality_RequiredFields */
-SELECT RecordID, RecordDate, Category, Region, Units, UnitValue, Status
-FROM tblSourceData
-WHERE RecordID Is Null
-   OR RecordDate Is Null
-   OR Category Is Null
-   OR Region Is Null
-   OR Units Is Null
-   OR UnitValue Is Null
-   OR Status Is Null;
+/* qryAllWorkshops */
+SELECT ID, Title, Category, FeePKR, Capacity, Booked,
+       Capacity-Booked AS Available,
+       FeePKR*Booked AS BookedValue
+FROM Workshops ORDER BY ID;
 
-/* qryDataQuality_DuplicateIDs */
-SELECT RecordID, Count(*) AS DuplicateCount
-FROM tblSourceData
-GROUP BY RecordID
-HAVING Count(*) > 1;
+/* qryWebAvailableByFee */
+SELECT ID, Title, Category, FeePKR, Capacity, Booked,
+       Capacity-Booked AS Available
+FROM Workshops
+WHERE Category="Web" AND Capacity>Booked
+ORDER BY FeePKR ASC;
 
-/* qrySummary_ByCategory */
-SELECT Category,
-       Count(*) AS RecordCount,
-       Sum(Units) AS TotalUnits,
-       Sum(Units * UnitValue) AS TotalValue,
-       Avg(UnitValue) AS AverageUnitValue
-FROM tblSourceData
-GROUP BY Category
-ORDER BY Sum(Units * UnitValue) DESC;
+/* qrySummary */
+SELECT Count(*) AS WorkshopCount,
+       Sum(FeePKR*Booked) AS TotalBookedValue,
+       Avg(FeePKR) AS MeanFee,
+       Sum(Capacity-Booked) AS TotalAvailable
+FROM Workshops;
 
-/* qrySummary_ByRegion */
-SELECT Region,
-       Count(*) AS RecordCount,
-       Sum(Units) AS TotalUnits,
-       Sum(Units * UnitValue) AS TotalValue
-FROM tblSourceData
-GROUP BY Region
-ORDER BY Region;
-
-/* qrySummary_ByMonth */
-SELECT Format(RecordDate, "yyyy-mm") AS RecordMonth,
-       Count(*) AS RecordCount,
-       Sum(Units) AS TotalUnits,
-       Sum(Units * UnitValue) AS TotalValue
-FROM tblSourceData
-GROUP BY Format(RecordDate, "yyyy-mm")
-ORDER BY Format(RecordDate, "yyyy-mm");
-
-/* qryExceptions_NonComplete */
-SELECT *
-FROM tblSourceData
-WHERE Status <> "Complete"
-ORDER BY RecordDate, RecordID;
-
-/* qryKPI_Overall */
-SELECT Count(*) AS RecordCount,
-       Sum(Units) AS TotalUnits,
-       Sum(Units * UnitValue) AS TotalValue,
-       Avg(UnitValue) AS AverageUnitValue
-FROM tblSourceData;
+/* qryDataQuality */
+SELECT ID, Title, Category, FeePKR, Capacity, Booked
+FROM Workshops
+WHERE ID Is Null OR Title Is Null OR Category Is Null
+   OR FeePKR Is Null OR Capacity Is Null OR Booked Is Null
+   OR FeePKR<0 OR Capacity<0 OR Booked<0 OR Booked>Capacity;
 
