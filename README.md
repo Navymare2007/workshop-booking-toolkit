@@ -15,8 +15,7 @@ CS181L P1 demonstration project for a fictional campus workshop catalogue and br
  - `index.html`, `styles.css`, `script.js` — responsive website
  - `data/source_data.csv` — exact W1–W6 assignment data
  - `excel/workshop-booking-analysis.xlsx` — formulas, analysis, dashboard chart, and checks
- - `access/workshop-booking.accdb` — Access table and saved queries
- - `access/schema.sql`, `access/queries.sql` — reproducible database definitions
+ - `access/schema.sql`, `access/queries.sql` — Access table and saved-query definitions (run in Access to create the `.accdb`)
  - `docs/workshop-booking-report.docx` — formatted report
  - `docs/workshop-booking-presentation.pptx` — six-slide presentation
  - `tests/test_cases.md` and `evidence/` — verification and contribution records
