@@ -5,7 +5,7 @@ CS181L P1 demonstration project for a fictional campus workshop catalogue and br
 ## Team
 
 - Faizan Naveed — 2630050
-- Taha Bin Qaiser — 2630090
+- M. Bilawal — 2630056
 - Muhammad Haroon — 2630070
 
 ## Included final deliverables
