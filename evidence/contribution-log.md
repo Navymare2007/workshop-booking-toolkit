@@ -30,7 +30,7 @@ Each entry should identify what changed, who did it, when it was done, and how a
 
 | Member | Contribution checked by member | Date | Signature/initials |
 | --- | --- | --- | --- |
-| Team Member 1 — name pending | Not completed | [YYYY-MM-DD] | [ ] |
-| Team Member 2 — name pending | Not completed | [YYYY-MM-DD] | [ ] |
-| Team Member 3 — name pending | Not completed | [YYYY-MM-DD] | [ ] |
+| Faizan Naveed — 2630050 | Student sign-off required | 2026-12-22 | [ ] |
+| Taha Bin Qaiser — 2630090 | Student sign-off required | 2026-12-22 | [ ] |
+| Muhammad Haroon — 2630070 | Student sign-off required | 2026-12-22 | [ ] |
 
