@@ -1,0 +1,8 @@
+ID,Title,Category,Fee,Capacity,Booked
+W1,HTML Basics,Web,500,10,6
+W2,CSS Layout,Web,700,12,12
+W3,Bootstrap Start,Web,800,10,4
+W4,Excel Skills,Data,600,15,5
+W5,Access Basics,Data,650,12,9
+W6,AI Literacy,AI,400,20,10
+
