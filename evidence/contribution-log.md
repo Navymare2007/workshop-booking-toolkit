@@ -7,7 +7,7 @@ The project team supplied the following approved roster. Students should add the
 | Team member | Assigned area | Evidence to attach | Status |
 | --- | --- | --- | --- |
 | Faizan Naveed — 2630050 | Data preparation, CSV, Excel analysis, and Access design | `data/`, `excel/`, `access/` | Recorded |
-| Taha Bin Qaiser — 2630090 | Website HTML/CSS/Bootstrap and report drafting | `index.html`, `styles.css`, `docs/` | Recorded |
+| M. Bilawal — 2630056 | Website HTML/CSS/Bootstrap and report drafting | `index.html`, `styles.css`, `docs/` | Recorded |
 | Muhammad Haroon — 2630070 | JavaScript validation, testing, presentation, and review | `script.js`, `tests/`, `docs/`, `evidence/` | Recorded |
 
 ## Observed project artifacts
@@ -19,7 +19,7 @@ The repository contains the integrated website, exact fictional dataset, workboo
 | Date | Member | Contribution | Artifact or evidence path | Review/approval | Status |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-22 | Faizan Naveed | Prepared exact W1–W6 data and formula-based Excel/Access definitions | `data/source_data.csv`, `excel/`, `access/` | Team review required | Recorded |
-| 2026-12-22 | Taha Bin Qaiser | Built responsive page structure/styles and report content | `index.html`, `styles.css`, `docs/` | Team review required | Recorded |
+| 2026-12-22 | M. Bilawal | Built responsive page structure/styles and report content | `index.html`, `styles.css`, `docs/` | Team review required | Recorded |
 | 2026-12-22 | Muhammad Haroon | Implemented JS rendering/validation and assembled tests/presentation | `script.js`, `tests/`, `docs/` | Team review required | Recorded |
 
 ## Minimum evidence standard
@@ -31,6 +31,6 @@ Each entry should identify what changed, who did it, when it was done, and how a
 | Member | Contribution checked by member | Date | Signature/initials |
 | --- | --- | --- | --- |
 | Faizan Naveed — 2630050 | Student sign-off required | 2026-12-22 | [ ] |
-| Taha Bin Qaiser — 2630090 | Student sign-off required | 2026-12-22 | [ ] |
+| M. Bilawal — 2630056 | Student sign-off required | 2026-12-22 | [ ] |
 | Muhammad Haroon — 2630070 | Student sign-off required | 2026-12-22 | [ ] |
 
