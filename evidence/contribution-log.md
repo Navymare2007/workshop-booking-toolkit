@@ -2,35 +2,35 @@
 
 ## Team roster
 
-The workspace does not contain approved names or a contribution record. The roster below is intentionally explicit about that gap and must be completed by the team.
+The project team supplied the following approved roster. Students should add their own signatures/sign-off dates before submission.
 
 | Team member | Assigned area | Evidence to attach | Status |
 | --- | --- | --- | --- |
-| Team Member 1 | Data preparation, CSV provenance, and Access import | Commit history, working notes, import screenshots, or signed review | Name and evidence pending |
-| Team Member 2 | Analysis, report drafting, and presentation traceability | Draft history, query outputs, report/slide review notes | Name and evidence pending |
-| Team Member 3 | Testing, research verification, and final submission review | Completed test log, source checks, checklist sign-off | Name and evidence pending |
+| Faizan Naveed — 2630050 | Data preparation, CSV, Excel analysis, and Access design | `data/`, `excel/`, `access/` | Recorded |
+| Taha Bin Qaiser — 2630090 | Website HTML/CSS/Bootstrap and report drafting | `index.html`, `styles.css`, `docs/` | Recorded |
+| Muhammad Haroon — 2630070 | JavaScript validation, testing, presentation, and review | `script.js`, `tests/`, `docs/`, `evidence/` | Recorded |
 
 ## Observed project artifacts
 
-The repository currently contains a synthetic CSV, Access schema and query definitions, a report draft, a presentation outline, and a test-case template. These files show the project structure, but they do not show which person created or reviewed each artifact. No individual contribution is therefore claimed here.
+The repository contains the integrated website, exact fictional dataset, workbook, Access definitions, report, presentation, test log, and evidence notes.
 
 ## Contribution record to complete
 
 | Date | Member | Contribution | Artifact or evidence path | Review/approval | Status |
 | --- | --- | --- | --- | --- | --- |
-| [YYYY-MM-DD] | [Team member] | [Specific work completed] | [Path or link] | [Reviewer] | Pending entry |
-| [YYYY-MM-DD] | [Team member] | [Specific work completed] | [Path or link] | [Reviewer] | Pending entry |
-| [YYYY-MM-DD] | [Team member] | [Specific work completed] | [Path or link] | [Reviewer] | Pending entry |
+| 2026-12-22 | Faizan Naveed | Prepared exact W1–W6 data and formula-based Excel/Access definitions | `data/source_data.csv`, `excel/`, `access/` | Team review required | Recorded |
+| 2026-12-22 | Taha Bin Qaiser | Built responsive page structure/styles and report content | `index.html`, `styles.css`, `docs/` | Team review required | Recorded |
+| 2026-12-22 | Muhammad Haroon | Implemented JS rendering/validation and assembled tests/presentation | `script.js`, `tests/`, `docs/` | Team review required | Recorded |
 
 ## Minimum evidence standard
 
-Each entry should identify what changed, who did it, when it was done, and how another team member verified it. A general statement such as â€œhelped with the projectâ€ is not sufficient. If work was AI-assisted, link it to the relevant AI trace entry and identify the human check that accepted, changed, or rejected the output.
+Each entry should identify what changed, who did it, when it was done, and how another team member verified it. A general statement such as “helped with the project” is not sufficient. If work was AI-assisted, link it to the relevant AI trace entry and identify the human check that accepted, changed, or rejected the output.
 
 ## Sign-off
 
 | Member | Contribution checked by member | Date | Signature/initials |
 | --- | --- | --- | --- |
-| Team Member 1 â€” name pending | Not completed | [YYYY-MM-DD] | [ ] |
-| Team Member 2 â€” name pending | Not completed | [YYYY-MM-DD] | [ ] |
-| Team Member 3 â€” name pending | Not completed | [YYYY-MM-DD] | [ ] |
+| Team Member 1 — name pending | Not completed | [YYYY-MM-DD] | [ ] |
+| Team Member 2 — name pending | Not completed | [YYYY-MM-DD] | [ ] |
+| Team Member 3 — name pending | Not completed | [YYYY-MM-DD] | [ ] |
 
