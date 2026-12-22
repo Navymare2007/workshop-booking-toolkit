@@ -1,64 +1,30 @@
-# PowerPoint outline â€” [Project title]
+# Campus Workshop Booking Toolkit — Presentation Outline
 
-Target length: 8â€“10 slides. Add a small source note to every data slide.
+## Slide 1 — Title
 
-## Slide 1 â€” Title
+CS181L P1 Campus Workshop Booking Toolkit. Team: Faizan Naveed 2630050, Taha Bin Qaiser 2630090, Muhammad Haroon 2630070.
 
-- [Project title]
-- [Subtitle, author, organisation, date]
-- Optional confidentiality classification
+## Slide 2 — Problem and solution
 
-## Slide 2 â€” Decision and scope
+Demonstrate one consistent set of fictional workshop records across CSV, Excel, Access definitions, and a responsive browser booking interface. The browser is a demonstration, not a real registration service.
 
-- Decision this work supports: [decision]
-- Questions answered: [three short questions]
-- Scope, period, and exclusions
+## Slide 3 — Data and findings
 
-## Slide 3 â€” Data and approach
+Six workshops W1–W6. Total booked value: PKR27,450. Mean fee: PKR608.33. Total available seats: 33. W2 is sold out; W1, W3, W4, W5, and W6 have capacity remaining.
 
-- Sources and provenance
-- Population and key definitions
-- Access workflow: import â†’ validation â†’ summaries
-- Source note: [source and extract date]
+## Slide 4 — Faizan’s contribution
 
-## Slide 4 â€” Headline findings
+Prepared the exact source dataset, formula-based workbook analysis, and Access table/query design. Demonstration: show Available and BookedValue formulas and the summary values.
 
-- Three concise findings, each with a number
-- One callout for the most decision-relevant result
-- Visual: KPI cards or a simple summary chart
+## Slide 5 — Taha’s contribution
 
-## Slide 5 â€” Category comparison
+Built the page structure, responsive styling, Bootstrap layout, accessible labels, table, filters, and responsive navigation. Demonstration: use search/category filters and show the sold-out W2 state.
 
-- Visual from `qrySummary_ByCategory`
-- Explain the largest category and the practical implication
-- Source note and period label
+## Slide 6 — Haroon’s contribution and verification
 
-## Slide 6 â€” Regional or time pattern
+Implemented JavaScript rendering, validation, quantity boundaries, fee calculation, and confirmation. Demonstration: W1 quantity 2 → PKR1000; W3 quantity 6 → PKR4800; W3 quantity 7 → rejected. Limitation: no persistence, authentication, payment, or live database.
 
-- Visual from `qrySummary_ByRegion` or `qrySummary_ByMonth`
-- Describe the pattern without implying causation
-- Identify any meaningful variation or stability
+## Source note
 
-## Slide 7 â€” Exceptions and data quality
-
-- Non-complete records and validation outcomes
-- What was corrected, excluded, or retained
-- Residual risk and evidence reference
-
-## Slide 8 â€” Recommendations
-
-- Prioritised actions
-- Owner, timing, and success measure for each
-- Decision/request for the audience
-
-## Slide 9 â€” Limitations and next steps
-
-- Important caveats
-- Data or process improvements
-- Review date and follow-up owner
-
-## Slide 10 â€” Appendix / Q&A
-
-- Definitions, detailed table, or methodology notes
-- References and evidence locations
+The workshop records are fictional and come from the assignment brief. Technical guidance checked: Bootstrap navbar documentation and MDN HTML input documentation, recorded in `evidence/research-verification.md`.
 
