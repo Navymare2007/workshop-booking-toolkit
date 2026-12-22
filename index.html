@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Book hands-on creative workshops with Field Notes Studio.">
-  <title>Field Notes Studio — Workshop bookings</title>
+  <meta name="description" content="Demonstration booking toolkit for six campus workshops.">
+  <title>Campus Workshop Booking Toolkit</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,9 +15,9 @@
   <a class="skip-link" href="#workshops">Skip to workshops</a>
   <header class="site-header">
     <nav class="nav shell" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="Field Notes Studio home">
-        <span class="brand-mark" aria-hidden="true">FN</span>
-        <span>Field Notes<br><em>Studio</em></span>
+      <a class="brand" href="#top" aria-label="Campus Workshop Booking Toolkit home">
+        <span class="brand-mark" aria-hidden="true">P1</span>
+        <span>Campus<br><em>Workshops</em></span>
       </a>
       <div class="nav-links">
         <a href="#workshops">Workshops</a>
@@ -30,9 +30,9 @@
   <main id="top">
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> Learn by making · Spring 2025</p>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> CS181L · P1 demonstration</p>
         <h1 id="hero-title">Make room for<br><span>good ideas.</span></h1>
-        <p class="hero-intro">Small-group workshops for curious people. Come with an open mind, leave with something you made yourself.</p>
+        <p class="hero-intro">A fictional campus catalogue demonstrating search, filtering, bounded booking quantities, validation, and calculated PKR totals.</p>
         <a class="button button-dark" href="#workshops">Explore workshops <span aria-hidden="true">↘</span></a>
       </div>
       <div class="hero-art" aria-hidden="true">
@@ -50,9 +50,9 @@
         <label class="search-wrap"><span class="visually-hidden">Search workshops</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search by name or skill…" autocomplete="off"></label>
         <div class="filters" aria-label="Filter workshops by category">
           <button class="filter active" type="button" data-filter="All">All</button>
-          <button class="filter" type="button" data-filter="Hands-on">Hands-on</button>
-          <button class="filter" type="button" data-filter="Mindful">Mindful</button>
-          <button class="filter" type="button" data-filter="Food & drink">Food & drink</button>
+          <button class="filter" type="button" data-filter="Web">Web</button>
+          <button class="filter" type="button" data-filter="Data">Data</button>
+          <button class="filter" type="button" data-filter="AI">AI</button>
         </div>
       </div>
       <div class="workshop-grid" id="workshop-grid" aria-live="polite"></div>
@@ -60,7 +60,7 @@
     </section>
 
     <section class="about-section" id="about" aria-labelledby="about-title">
-      <div class="shell about-grid"><div><p class="eyebrow">02 / Why Field Notes</p><h2 id="about-title">A little less<br><em>screen time.</em></h2></div><div class="about-copy"><p>We believe the best learning happens with your hands busy and your phone out of reach. Our workshops are intentionally small, welcoming spaces for trying something new.</p><div class="stat-row"><div><strong>6–12</strong><span>people per session</span></div><div><strong>100%</strong><span>good energy guaranteed</span></div></div></div></div>
+      <div class="shell about-grid"><div><p class="eyebrow">02 / What this demonstrates</p><h2 id="about-title">Evidence-led<br><em>web work.</em></h2></div><div class="about-copy"><p>Every workshop record uses the same fictional source data across the website, spreadsheet and Access plan. No live registration or payment is performed.</p><div class="stat-row"><div><strong>6</strong><span>consistent records</span></div><div><strong>3</strong><span>categories</span></div></div></div></div>
     </section>
 
     <section class="booking-section shell" id="booking" aria-labelledby="booking-title">
@@ -77,11 +77,12 @@
             <button class="button button-dark submit-button" type="submit">Reserve my seats <span aria-hidden="true">↗</span></button><p class="form-footnote">No payment today. We’ll confirm your place by email.</p>
           </form>
         </div>
-        <aside class="booking-summary" aria-label="Booking summary"><p class="summary-label">Summary</p><div class="summary-empty" id="summary-empty">Your selected workshop<br>will appear here.</div><div id="summary-content" hidden><div class="summary-color" id="summary-color"></div><h3 id="summary-name"></h3><p id="summary-meta"></p><div class="summary-line"><span>Seats</span><strong id="summary-seats">1</strong></div><div class="summary-line total"><span>Total</span><strong id="summary-total">£0</strong></div></div><p class="summary-note">All materials are included in your booking.</p></aside>
+        <aside class="booking-summary" aria-label="Booking summary"><p class="summary-label">Summary</p><div class="summary-empty" id="summary-empty">Your selected workshop<br>will appear here.</div><div id="summary-content" hidden><div class="summary-color" id="summary-color"></div><h3 id="summary-name"></h3><p id="summary-meta"></p><div class="summary-line"><span>Seats</span><strong id="summary-seats">1</strong></div><div class="summary-line total"><span>Total</span><strong id="summary-total">PKR0</strong></div></div><p class="summary-note">This is a simulated booking; no live registration is saved.</p></aside>
       </div>
     </section>
   </main>
-  <footer class="footer"><div class="shell"><span>© 2025 Field Notes Studio</span><span>Made for making things.</span></div></footer>
+  <footer class="footer"><div class="shell"><span>© 2026 Campus Workshop Booking Toolkit</span><span>Fictional demonstration data.</span></div></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
+
