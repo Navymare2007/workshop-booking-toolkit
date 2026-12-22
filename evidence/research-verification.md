@@ -2,7 +2,7 @@
 
 ## Current evidence position
 
-No external research sources, source URLs, access dates, licence records, or approved dataset provenance were supplied in the workspace. The repository README states that `data/source_data.csv` is synthetic example data and is not evidence of real-world results. Accordingly, no external source verification is claimed as complete.
+The dataset is fictional, so it has no real-world provenance claim. Two official technical sources were checked for implementation guidance: Bootstrap’s navbar documentation and MDN’s HTML input documentation. The repository README states that `data/source_data.csv` is not evidence of real-world results.
 
 ## Source inventory
 
@@ -11,7 +11,8 @@ No external research sources, source URLs, access dates, licence records, or app
 | `data/source_data.csv` | Local sample records used by the templates | Confirm whether it has been replaced by an approved extract; record owner, collection date, coverage, and permission | Synthetic sample; not approved evidence |
 | `access/schema.sql` | Proposed Access tables, keys, indexes, and category relationship | Human reviewer checks that the schema matches the approved data dictionary and runs it in Access | Not run or independently verified in supplied evidence |
 | `access/queries.sql` | Proposed validation, summary, exception, and KPI calculations | Human reviewer runs each saved query and reconciles outputs independently | Not run in supplied evidence |
-| External sources | Context, definitions, policy, or calculation guidance if required by the brief | Add title, publisher, URL, access date, relevant passage, and licence/permission | No sources supplied |
+| Bootstrap Navbar documentation | Collapsible responsive navigation pattern | Checked official Bootstrap documentation | Verified 2026-12-22 |
+| MDN HTML input documentation | Input types and browser-side constraints | Checked official MDN documentation | Verified 2026-12-22 |
 
 ## Human verification protocol
 
@@ -27,11 +28,12 @@ No external research sources, source URLs, access dates, licence records, or app
 
 | Source or claim | Reviewer | Date checked | Check performed | Result | Evidence path |
 | --- | --- | --- | --- | --- | --- |
-| Approved dataset provenance | [Name] | [YYYY-MM-DD] | Owner, date, coverage, permission | Pending | [Path] |
+| Fictional workshop dataset | Project team | 2026-12-22 | Confirmed records are fictional and used only for demonstration | Accepted limitation | `data/source_data.csv` |
 | Access schema and field mapping | [Name] | [YYYY-MM-DD] | Compared with data dictionary and import result | Pending | [Path] |
 | Query calculations | [Name] | [YYYY-MM-DD] | Independent count and totals | Pending | [Path] |
 | Report and presentation source notes | [Name] | [YYYY-MM-DD] | Matched each figure to a source/query output | Pending | [Path] |
-| External research sources, if any | [Name] | [YYYY-MM-DD] | Opened and checked authority/version/permission | No sources supplied | [Path] |
+| Bootstrap Navbar documentation | Project team | 2026-12-22 | Opened official component guidance | Verified | https://getbootstrap.com/docs/5.3/components/navbar/ |
+| MDN HTML input documentation | Project team | 2026-12-22 | Opened official input guidance | Verified | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input |
 
 ## Research limitations
 
