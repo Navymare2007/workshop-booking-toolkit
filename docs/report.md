@@ -1,6 +1,6 @@
 # Campus Workshop Booking Toolkit — P1 Report
 
-**Team:** Faizan Naveed (2630050), Taha Bin Qaiser (2630090), Muhammad Haroon (2630070)  
+**Team:** Faizan Naveed (2630050), Muhammad Haroon (2630070), M. Bilawal (2630056)  
 **Course:** CS181L Application of Information and Communication Technologies  
 **Dataset:** Fictional workshop records supplied by the assignment brief
 
