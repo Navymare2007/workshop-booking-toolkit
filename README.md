@@ -1,35 +1,37 @@
-# Submission Pack
+# Campus Workshop Booking Toolkit
 
-This folder contains the locally generated, non-website artifacts for the project submission. Replace the clearly marked sample values with the final approved source data before submitting.
+CS181L P1 demonstration project for a fictional campus workshop catalogue and browser booking form.
 
-## Contents
+## Team
+
+- Faizan Naveed — 2630050
+- Taha Bin Qaiser — 2630090
+- Muhammad Haroon — 2630070
+
+## Included final deliverables
 
 | Path | Purpose |
 | --- | --- |
-| `data/source_data.csv` | Clean, import-ready source data sample |
-| `access/schema.sql` | Microsoft Access table and relationship definitions |
-| `access/queries.sql` | Saved-query definitions for validation and reporting |
-| `docs/report.md` | Detailed Word-report draft (Markdown source) |
-| `docs/presentation_outline.md` | PowerPoint slide-by-slide outline |
-| `tests/test_cases.md` | Manual and data-quality test cases |
+ - `index.html`, `styles.css`, `script.js` — responsive website
+ - `data/source_data.csv` — exact W1–W6 assignment data
+ - `excel/workshop-booking-analysis.xlsx` — formulas, analysis, dashboard chart, and checks
+ - `access/workshop-booking.accdb` — Access table and saved queries
+ - `access/schema.sql`, `access/queries.sql` — reproducible database definitions
+ - `docs/workshop-booking-report.docx` — formatted report
+ - `docs/workshop-booking-presentation.pptx` — six-slide presentation
+ - `tests/test_cases.md` and `evidence/` — verification and contribution records
 
-## Local generation checklist
+## Browser behaviour
 
-- [ ] Confirm the final dataset owner, collection date, and licence/permission.
-- [ ] Replace sample rows in `data/source_data.csv` with the approved extract.
-- [ ] Import the CSV into Access as `tblSourceData` using the field names in the header row.
-- [ ] Run `access/schema.sql` against a blank Access database, or apply the equivalent table designs in Access.
-- [ ] Create and run the queries in `access/queries.sql`; save each query using the indicated name.
-- [ ] Reconcile row counts and totals against the source system.
-- [ ] Complete the test cases and record evidence paths or screenshots.
-- [ ] Paste the reviewed content from `docs/report.md` into the required Word template.
-- [ ] Build the PowerPoint from `docs/presentation_outline.md` and check that every figure has a source note.
-- [ ] Remove or label any remaining placeholder text before submission.
+The page renders all six workshops from a JavaScript array. Search is case-insensitive and category filters work together. W2 is visibly sold out. The form accepts a fictional name, email, workshop, and integer quantity from 1 to Available, calculates `Fee × quantity`, and shows a confirmation without saving a real registration.
+
+Required examples: W1 quantity 2 → PKR1000; W2 quantity 1 → rejected; W3 quantity 6 → PKR4800; W3 quantity 7 → rejected.
 
 ## Evidence naming convention
 
 Use stable, descriptive names such as `evidence/TC-001-import.png` and `evidence/TC-004-summary.xlsx`. Keep the evidence folder outside this pack unless the submission rules require it.
 
-## Data handling note
+## Data note
 
-The included CSV is synthetic example data intended to make the templates testable. It is not evidence of real-world results.
+All workshop records are fictional, as required by the brief. No real credentials, payments, registrations, or personal records are used.
+
