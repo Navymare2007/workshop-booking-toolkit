@@ -1,32 +1,16 @@
-/* Microsoft Access DDL. Run statements individually if the Access UI rejects a batch. */
+/* Access schema for the fictional CS181L workshop dataset. */
 
-CREATE TABLE tblSourceData (
-    RecordID TEXT(20) NOT NULL,
-    RecordDate DATETIME NOT NULL,
-    Category TEXT(50) NOT NULL,
-    Region TEXT(30) NOT NULL,
-    Units INTEGER NOT NULL,
-    UnitValue CURRENCY NOT NULL,
-    Status TEXT(20) NOT NULL,
-    SourceReference TEXT(50),
-    CONSTRAINT pk_tblSourceData PRIMARY KEY (RecordID)
+CREATE TABLE Workshops (
+    ID TEXT(3) NOT NULL,
+    Title TEXT(100) NOT NULL,
+    Category TEXT(20) NOT NULL,
+    FeePKR CURRENCY NOT NULL,
+    Capacity INTEGER NOT NULL,
+    Booked INTEGER NOT NULL,
+    CONSTRAINT pk_Workshops PRIMARY KEY (ID)
 );
 
-CREATE TABLE tblCategory (
-    Category TEXT(50) NOT NULL,
-    CategoryDescription TEXT(255),
-    CONSTRAINT pk_tblCategory PRIMARY KEY (Category)
-);
+CREATE INDEX ix_Workshops_Category ON Workshops (Category);
 
-CREATE INDEX ix_tblSourceData_RecordDate ON tblSourceData (RecordDate);
-CREATE INDEX ix_tblSourceData_Category ON tblSourceData (Category);
-CREATE INDEX ix_tblSourceData_Region ON tblSourceData (Region);
-
-/* Optional lookup relationship after tblCategory has been populated. */
-ALTER TABLE tblSourceData
-ADD CONSTRAINT fk_tblSourceData_Category
-FOREIGN KEY (Category) REFERENCES tblCategory (Category);
-
-/* Import note: if the CSV is imported before the schema is created, map
-   RecordDate as Date/Time, Units as Integer, and UnitValue as Currency. */
+/* Available and BookedValue are deliberately derived in queries/formulas. */
 
