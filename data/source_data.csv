@@ -1,10 +1,8 @@
-RecordID,RecordDate,Category,Region,Units,UnitValue,Status,SourceReference
-R-0001,2025-01-15,Alpha,North,12,24.50,Complete,SAMPLE-001
-R-0002,2025-01-18,Beta,South,8,31.00,Complete,SAMPLE-002
-R-0003,2025-02-03,Alpha,East,15,18.75,Complete,SAMPLE-003
-R-0004,2025-02-11,Gamma,West,5,42.00,Pending,SAMPLE-004
-R-0005,2025-03-07,Beta,North,10,27.50,Complete,SAMPLE-005
-R-0006,2025-03-19,Gamma,South,7,36.25,Cancelled,SAMPLE-006
-R-0007,2025-04-02,Alpha,West,20,16.00,Complete,SAMPLE-007
-R-0008,2025-04-22,Beta,East,9,29.90,Complete,SAMPLE-008
+ID,Title,Category,FeePKR,Capacity,Booked,Available,BookedValue
+W1,HTML Basics,Web,500,10,6,4,3000
+W2,CSS Layout,Web,700,12,12,0,8400
+W3,Bootstrap Start,Web,800,10,4,6,3200
+W4,Excel Skills,Data,600,15,5,10,3000
+W5,Access Basics,Data,650,12,9,3,5850
+W6,AI Literacy,AI,400,20,10,10,4000
 
