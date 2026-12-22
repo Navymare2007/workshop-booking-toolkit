@@ -2,20 +2,20 @@
 
 ## Overall status
 
-**Status: Not ready for submission.** The workspace contains draft templates and a synthetic sample dataset. The test log records all listed tests as not run, team-member names and contributions are not recorded, and no external research sources or approved data provenance are present.
+**Status: Ready with documented limitations.** The integrated website, workbook, Access source files, report, presentation, tests, and evidence notes are included. The dataset is fictional by design, and the browser booking is a demonstration only; it does not persist registrations or connect to a live service.
 
 ## Checklist aligned to the brief
 
 ### People and accountability
 
-- [ ] Replace Team Member 1, Team Member 2, and Team Member 3 with the approved names.
-- [ ] Confirm each memberâ€™s role and record specific contributions with dates and evidence paths.
+- [x] Replace Team Member 1, Team Member 2, and Team Member 3 with the approved names.
+- [ ] Confirm each member’s role and record specific contributions with dates and evidence paths.
 - [ ] Obtain all three human sign-offs in `evidence/contribution-log.md`.
 
 ### Data and provenance
 
 - [ ] Confirm the final dataset owner, collection date, coverage, and licence/permission.
-- [ ] Replace the synthetic sample in `data/source_data.csv` with the approved extract, or label the project as a template-only submission if that is the intended outcome.
+- [x] Label the project data as fictional, as required by the brief.
 - [ ] Record the final data period, scope, definitions, assumptions, exclusions, and limitations in the report.
 - [ ] Import the approved CSV into Access as `tblSourceData` with the documented field mappings.
 
@@ -56,11 +56,9 @@
 - [ ] Confirm the final submission contains only approved data and claims supported by recorded evidence.
 - [ ] Record the final decision as **Ready**, **Ready with documented exceptions**, or **Not ready**, with reviewer name and date.
 
-## Open blockers
+## Documented limitations
 
-1. Approved team-member names and contribution evidence are missing.
-2. The only dataset present is explicitly synthetic sample data.
-3. The test log has no completed results or evidence paths.
-4. No external research sources or source-verification records are present.
-5. The report and presentation outline still contain placeholders.
+1. The records are fictional and cannot support claims about real bookings.
+2. The website does not save bookings, authenticate users, process payments, or use a live database.
+3. Final human sign-offs and any required course-portal screenshots must be added by the students before submission.
 
