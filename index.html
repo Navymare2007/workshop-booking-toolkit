@@ -8,7 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/bootstrap/bootstrap.min.css">
   <link rel="stylesheet" href="styles.css">
+  <script defer src="assets/bootstrap/bootstrap.bundle.min.js"></script>
   <script defer src="script.js"></script>
 </head>
 <body>
@@ -19,7 +21,8 @@
         <span class="brand-mark" aria-hidden="true">P1</span>
         <span>Campus<br><em>Workshops</em></span>
       </a>
-      <div class="nav-links">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="true" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="nav-links collapse show" id="primaryNav">
         <a href="#workshops">Workshops</a>
         <a href="#about">Our approach</a>
         <a class="nav-cta" href="#booking">Your booking <span id="nav-count">0</span></a>
@@ -61,6 +64,26 @@
 
     <section class="about-section" id="about" aria-labelledby="about-title">
       <div class="shell about-grid"><div><p class="eyebrow">02 / What this demonstrates</p><h2 id="about-title">Evidence-led<br><em>web work.</em></h2></div><div class="about-copy"><p>Every workshop record uses the same fictional source data across the website, spreadsheet and Access plan. No live registration or payment is performed.</p><div class="stat-row"><div><strong>6</strong><span>consistent records</span></div><div><strong>3</strong><span>categories</span></div></div></div></div>
+    </section>
+
+    <section class="shell" id="evidence" aria-labelledby="evidence-title" style="padding-bottom:80px">
+      <div class="container-fluid px-0">
+        <div class="row g-4 align-items-start">
+          <div class="col-12 col-md-7">
+            <p class="eyebrow">04 / Integrated evidence</p>
+            <h2 id="evidence-title">A toolkit that travels.</h2>
+            <img class="img-fluid rounded mt-3" src="assets/images/campus.png" alt="Abstract three-colour campus workshop graphic">
+            <figure class="mt-3"><img class="img-fluid rounded" src="assets/svg/banner.svg" alt="Campus Skills Week fictional workshop banner"><figcaption class="small text-muted mt-2">Relative image and SVG assets remain available when the project folder is moved.</figcaption></figure>
+          </div>
+          <div class="col-12 col-md-5">
+            <div class="p-3 border rounded bg-light mb-4"><p class="fw-semibold mb-2">Briefing audio</p><audio class="w-100" controls src="assets/media/welcome.wav"><span>Your browser does not support audio playback.</span></audio><p class="small text-muted mt-2 mb-0">Caption: short fictional welcome briefing for the demonstration.</p></div>
+            <div class="accordion" id="evidenceAccordion">
+              <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#evidenceOne" aria-expanded="true" aria-controls="evidenceOne">What is included?</button></h3><div id="evidenceOne" class="accordion-collapse collapse show" data-bs-parent="#evidenceAccordion"><div class="accordion-body">Website, workbook, Access files, report, presentation, tests, and evidence notes.</div></div></div>
+              <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#evidenceTwo" aria-expanded="false" aria-controls="evidenceTwo">What is fictional?</button></h3><div id="evidenceTwo" class="accordion-collapse collapse" data-bs-parent="#evidenceAccordion"><div class="accordion-body">Workshop records and booking confirmations are demonstrations only. No real registration or payment is saved.</div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="booking-section shell" id="booking" aria-labelledby="booking-title">
