@@ -1,99 +1,37 @@
-# [Project title]
+# Campus Workshop Booking Toolkit — P1 Report
 
-**Author:** [Name]  
-**Version:** [v1.0]  
-**Date:** [YYYY-MM-DD]  
-**Data period:** [Start date] to [End date]
+**Team:** Faizan Naveed (2630050), Taha Bin Qaiser (2630090), Muhammad Haroon (2630070)  
+**Course:** CS181L Application of Information and Communication Technologies  
+**Dataset:** Fictional workshop records supplied by the assignment brief
 
-> Word conversion note: apply the submission's required heading styles, insert the approved figures/tables, and remove all square-bracket placeholders before export.
+## Purpose and scope
 
-## Executive summary
+This project demonstrates a campus workshop catalogue and booking form. It covers six fictional workshops, formula-based analysis, an Access-ready database design, and a responsive browser interface. It does not create real registrations, authenticate users, process payments, or connect to a live database.
 
-This report analyses **[subject/process]** over **[period]** using **[source/system]**. The analysis covers **[population and scope]** and measures **[key measures]**. The main finding is **[one-sentence finding]**. The recommended action is **[recommendation]**, owned by **[role/team]**, by **[date]**.
+## Data and calculations
 
-## 1. Purpose and questions
+| ID | Workshop | Category | Fee PKR | Capacity | Booked | Available | Booked value PKR |
+|---|---|---|---:|---:|---:|---:|---:|
+| W1 | HTML Basics | Web | 500 | 10 | 6 | 4 | 3,000 |
+| W2 | CSS Layout | Web | 700 | 12 | 12 | 0 | 8,400 |
+| W3 | Bootstrap Start | Web | 800 | 10 | 4 | 6 | 3,200 |
+| W4 | Excel Skills | Data | 600 | 15 | 5 | 10 | 3,000 |
+| W5 | Access Basics | Data | 650 | 12 | 9 | 3 | 5,850 |
+| W6 | AI Literacy | AI | 400 | 20 | 10 | 10 | 4,000 |
 
-The purpose of this work is to **[decision or assessment purpose]**. It answers:
+The workbook derives `Available = Capacity - Booked` and `BookedValue = FeePKR × Booked`. Total booked value is PKR27,450, mean fee is PKR608.33, and total available seats are 33.
 
-1. [Question one]
-2. [Question two]
-3. [Question three]
+## Website implementation
 
-Out of scope: [explicit exclusions].
+The JavaScript array renders all six records. Search is case-insensitive and filters by title, ID, or category. Web/Data/AI category filters work with search. W2 is shown as sold out. The accessible form validates fictional name, email, workshop, consent, and integer quantity from 1 to the selected workshop’s available seats. Successful submissions calculate the fee and display a confirmation without storing the booking.
 
-## 2. Data and method
+Required examples are implemented: W1 quantity 2 accepts for PKR1000; W2 quantity 1 rejects because it is sold out; W3 quantity 6 accepts for PKR4800; W3 quantity 7 rejects because it exceeds availability.
 
-### 2.1 Sources and provenance
+## Excel and Access
 
-| Source | Owner | Extract date | Coverage | Evidence |
-| --- | --- | --- | --- | --- |
-| `data/source_data.csv` | [Owner] | [Date] | [Coverage] | [File/link/reference] |
+`excel/workshop-booking-analysis.xlsx` contains SourceData, Analysis, Dashboard, and Checks sheets. The dashboard includes total booked value, mean fee, available seats, and an available-seat chart. `access/schema.sql` defines the Workshops table with ID as the primary key. `access/queries.sql` defines the all-workshops, available Web workshops sorted by fee, summary, and data-quality queries. The Access desktop application could not be automated in the build session, so the SQL definitions are supplied for reproducible creation of the `.accdb` file.
 
-The supplied CSV is a synthetic template until replaced by the approved extract. The Access database uses `tblSourceData` as the fact table. The saved queries in `access/queries.sql` provide the validation and summary calculations.
+## Verification and limitations
 
-### 2.2 Definitions and assumptions
-
-| Term/measure | Definition | Assumption or limitation |
-| --- | --- | --- |
-| Total units | Sum of `Units` | [Assumption] |
-| Total value | Sum of `Units Ã— UnitValue` | [Currency and rounding] |
-| Complete record | `Status = "Complete"` | [Business rule] |
-
-### 2.3 Data preparation
-
-Describe import settings, date handling, duplicate handling, missing-value treatment, currency/units, and any exclusions. Reference completed test cases in `tests/test_cases.md`.
-
-## 3. Results
-
-### 3.1 Overall position
-
-| KPI | Result | Interpretation |
-| --- | ---: | --- |
-| Records | [n] | [Interpretation] |
-| Total units | [n] | [Interpretation] |
-| Total value | [currency] | [Interpretation] |
-| Average unit value | [currency] | [Interpretation] |
-
-**Figure 1 â€” [Title].** [Insert approved chart and source note.]
-
-### 3.2 Category and regional comparison
-
-Summarise the category and region outputs from `qrySummary_ByCategory` and `qrySummary_ByRegion`. Explain the largest differences and any pattern that affects the decision.
-
-**Table 1 â€” Category summary.** [Insert output or a formatted extract.]  
-**Figure 2 â€” Regional comparison.** [Insert chart with units, value, and period labels.]
-
-### 3.3 Exceptions and quality findings
-
-Report non-complete records from `qryExceptions_NonComplete`, plus the outcomes of required-field and duplicate-ID checks. Distinguish data-quality issues from genuine business exceptions.
-
-## 4. Discussion
-
-Interpret the results against the project questions. Explain plausible drivers, alternative interpretations, and what the data cannot establish. Do not claim causation unless the method supports it.
-
-## 5. Recommendations and implementation
-
-| Priority | Recommendation | Owner | Timing | Success measure |
-| --- | --- | --- | --- | --- |
-| 1 | [Action] | [Owner] | [Date] | [Measure] |
-| 2 | [Action] | [Owner] | [Date] | [Measure] |
-
-## 6. Limitations and risks
-
-Document coverage gaps, sample bias, missing values, measurement uncertainty, data freshness, and any privacy/security considerations. State which conclusions should be revisited when better data becomes available.
-
-## 7. Conclusion
-
-The analysis shows **[conclusion]**. The immediate next step is **[action]**, followed by **[review point]**.
-
-## Appendix A â€” Reproducibility
-
-1. Import `data/source_data.csv` into Access as `tblSourceData`.
-2. Apply `access/schema.sql` and populate the category lookup if used.
-3. Save and run the queries in `access/queries.sql`.
-4. Record outputs and evidence against `tests/test_cases.md`.
-
-## Appendix B â€” References
-
-List source documents, URLs, access dates, policy versions, and any calculation guidance used.
+The test log records the CSV structure, unique IDs, formula outputs, browser boundary cases, and responsive layout requirements. Bootstrap navbar guidance and MDN input-validation guidance were checked as official technical references. The records are fictional; conclusions must not be treated as real booking statistics. Final student sign-offs and any course-portal screenshots remain the team’s responsibility.
 
